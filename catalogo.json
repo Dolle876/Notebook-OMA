@@ -1,0 +1,719 @@
+{
+ "olimpiadas": [
+  {
+   "nombre": "IMO",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Determinar todos los números reales α tales que, para cada entero positivo n, el entero ⌊α⌋ + ⌊2α⌋ + · · · + ⌊nα⌋ es un múltiplo de n. (Nota: la parte entera ⌊z⌋ denota el mayor entero que es menor o igual a z. Por ejemplo, ⌊−π⌋ = −4 y ⌊2⌋ = ⌊2,9⌋ = 2.)"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "Determinar todas las parejas (a, b) de enteros positivos para las que existen enteros positivos g y N tales que mcd(an + b, bn + a) = g se cumple para todo n ⩾ N . (Nota: mcd(x, y) denota el máximo común divisor de x e y.)"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Sea a1, a2, a3, . . . una sucesión infinita de enteros positivos, y sea N un entero positivo. Supongamos que, para cada n > N , an es igual al número de veces que aparece el valor an−1 en la lista a1, a2, . . . , an−1. Demostrar que al menos una de las sucesiones a1, a3, a5, . . . y a2, a4, a6, . . . es eventualmente periódica. (Una sucesión infinita b1, b2, b3, . . . es eventualmente periódica si existen enteros positivos p y M tales que bm+p = bm para todo m ⩾ M .) Spanish (spa), day 1"
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Sea ABC un triángulo con AB < AC < BC. Sean I y ω el incentro y el incírculo del triángulo ABC, respectivamente. Sea X el punto de la recta BC, diferente de C, tal que la recta paralela a AC que pasa por X es tangente a ω. Análogamente, sea Y el punto de la recta BC, diferente de B, tal que la recta paralela a AB que pasa por Y es tangente a ω. La recta AI corta de nuevo al circuncírculo del triángulo ABC en P ̸= A. Sean K y L los puntos medios de AC y AB, respectivamente. Demostrar que ∠KIL + ∠Y P X = 180◦."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "El caracol Turbo juega un juego en un tablero con 2024 filas y 2023 columnas. En 2022 de las casillas del tablero se han escondido monstruos. Inicialmente, Turbo no sabe donde está ninguno de los monstruos, pero sabe que hay exactamente un monstruo en cada fila excepto en la primera y en la última fila, y que cada columna contiene a lo más un monstruo. Turbo hace una serie de intentos para ir de la primera a la última fila. En cada intento, elige empezar en cualquier casilla de la primera fila y a continuación repetidamente se mueve a una casilla vecina con la que comparta un lado. (Le está permitido regresar a una casilla visitada previamente.) Si llega a una casilla con un monstruo, su intento termina y es transportado de vuelta a la primera fila para comenzar un nuevo intento. Los monstruos no se mueven, y Turbo recuerda si en cada casilla visitada hay o no hay un monstruo. Si llega a una casilla de la última fila, su intento termina y el juego finaliza. Determinar el menor valor de n para el cual Turbo tiene una estrategia que le garantiza llegar a la última fila en el n-ésimo intento o antes, independientemente de la ubicación de los monstruos."
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Sea Q el conjunto de los números racionales. Una función f : Q → Q se llama acuaesuliana si se satisface la siguiente propiedad: para cada x, y ∈ Q, f (x + f (y)) = f (x) + y o f (f (x) + y) = x + f (y). Demostrar que existe un entero c tal que para toda función acuaesuliana f hay a lo más c números racionales distintos de la forma f (r) + f (−r) para algún número racional r, y encontrar el menor valor posible de c. Spanish (spa), day 2"
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Intercolegial / Interescolar · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "En la panadería, una docena de facturas cuesta $540 y un kilo de pan cuesta $320. Dani compró dos docenas de facturas y un cuarto kilo de pan. Pagó con $2000. ¿Cuánto gastó Dani? ¿Cuánto le dieron de vuelto?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura: ABCE es un cuadrado, CD = DE. AB mide 32cm Perímetro de CDE = 72cm ¿Cuál es el perímetro de la figura? ¿Cuál es la longitud de cada uno de los lados de CDE?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "En el estante de las frutas, hay banana, durazno, frutilla y manzana; en el estante de las verduras, hay cebolla, lechuga, papa y tomate. Cami quiere elegir 3 frutas distintas y 2 verduras distintas. ¿De cuántas maneras puede hacerlo? Explica cómo las contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Ariel, Bruno y Cande van al mismo club. Ariel va siempre cada 4 días, Bruno va cada 5 días y Cande va cada 8 días. Si el 1 de mayo coincidie- ron los tres en el club, determinar qué día se encontrarán los tres la pró- xima vez."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "El número 2025 tiene la cifra de las decenas igual a la de las unidades de mil (ambas valen 2). Además, la suma de la cifra de las unidades más la de las centenas es igual a 5 (pues 5+0=5) Determinar cuántos números de 4 cifras, incluyendo al 2025, tienen estas mismas dos propiedades."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "El rectángulo de la figura está dividido en dos regiones, A y B, mediante un segmento que pasa por uno de sus vértices. Sabiendo que área( ) 2 área( ) 9 A B  , calcular a b . a b B A a b B A"
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Intercolegial / Interescolar · Nivel 2",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Manu compra una revista cada mes y un libro cada dos meses. En enero de 2023 compró una revista y un libro. El precio de un libro es cinco veces el precio de una revista. En todo el año 2023 gastó $54600 en libros y revistas. ¿Cuántas revistas y cuántos libros compró Manu en 2023? ¿Cuál era el precio de una revista? ¿Cuál era el precio de un libro?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura, ABCD es un cuadrado. ABCD está partido en dos rectángulos grandes iguales y dos rectángulos chicos iguales. AB = 3 EF Perímetro de ABCD = 48 cm. ¿Cuál es el perímetro de un rectángulo grande? ¿Cuál es el perímetro de un rectángulo chico?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Sofía escribió la lista de todos los números de 3 cifras que cumplen estas condiciones: • No tienen cifras repetidas. • La última cifra es igual a la suma de las dos primeras cifras. ¿Cuántos números escribió Sofía? Explica cómo los contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Se tiene la siguiente tabla de dos filas y cinco columnas y en cada casi- lla está escrito un número entero positivo."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "3 4 5 6 a a+1 a+2 a+3 a+4 Determinar el menor valor mayor que 2 del número entero a, tal que en cada columna, el número escrito en la segunda fila sea múltiplo del nú- mero escrito en la primera fila. Es decir, a sea múltiplo de 2, a+1 sea múltiplo de 3, a+2 sea múltiplo de 4, a+3 sea múltiplo de 5 y a+4 sea múltiplo de 6. 2. En el pizarrón está escrita la lista de todos los enteros positivos entre 1 y 700 inclusive, en orden creciente. Bruno borra todos los números que son cuadrados perfectos y todos los números que son cubos perfectos. Ahora la lista comienza así: 2, 3, 5, 6, 7, 10, 11, … Determinar la cantidad total de números que quedan escritos en el piza- rrón."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sea ABCD un cuadrado cuyo lado mide 3cm. El segmen- to EF mide 1cm y es paralelo al lado AB. Calcular el área de la zona sombreada. D C A B E F D C A B E F"
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Intercolegial / Interescolar · Nivel 3",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "En el bar, por un café y un alfajor se pagan $3600; por un té y un alfajor se pagan $3300; por dos cafés y un alfajor se pagan $5700. ¿Cuánto se paga por un café? ¿Cuánto se paga por un té? ¿Cuánto se paga por un alfajor?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura, ABCD es un rectángulo, AB = 2 BC Perímetro de ABCD = 144cm ABCD está partido en tres rectángulos iguales. ¿Cuál es el área del rectángulo EFGH? ¿Cuál es el perímetro del rectángulo EFGH? ¿Cuál es el perímetro del rectángulo EBCH?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Lucía escribe en su cuaderno todos los números de 3 cifras que cumplen estas condiciones: • son impares, • son menores que 300, • todas sus cifras son distintas, • no tienen ninguna cifra igual a 0. ¿Cuántos números escribió Lucía? Explica cómo los contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Utilizando los 10 números 140, 141, 142, 143, 144, 145, 146, 147, 148, 149 hay que hacer una lista que tenga la mayor cantidad posible de estos números, sin repeticiones, de modo que cada pareja de números que estén uno a continuación de otro en la lista tengan al menos un factor común. Dar la lista, indicando un factor común para cada pareja de números ve- cinos. Explicar por qué algunos números quedaron fuera de la lista."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Hallar la cantidad de enteros n tales que: 2000 7000n  , n es múlti- plo de 2 y los dígitos de n son todos diferentes."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "En una circunferencia 1 sean A y B dos puntos diametralmente opues- tos tales que el segmento AB tiene longitud 13. Con centro en A y radio 12 se traza la circunferencia 2 que corta a 1 en C y D. Calcular el área del cuadrilátero ACBD."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Nacional · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Bruno hace una lista de números enteros positivos consecutivos tales que cada número de la lista tiene un divisor común con 2024 que es más grande que 1. Determinar la mayor cantidad de números que puede tener la lista de Bruno."
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "Se tiene un tablero de 33 y nueve tarjetas con los números 4, 3, 2, 1,0,1,2,3,4    . Determinar de cuántas maneras se pueden distribuir las tarjetas en las nueve casillas del tablero, una en cada casilla, de modo que la suma de los números de las 3 tarjetas en cada fila, en cada columna y en cada una de las 2 diagonales sea siempre un número no negativo."
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Una araña y una mosca están sobre la superficie de un cubo de arista 1. La mosca quiere ubicarse en una posición tal que el menor camino hasta la araña, caminando por la superficie del cubo, sea lo mayor posible. Decidir si el lugar en el que debe posarse la mosca es siempre el punto opuesto al de la araña. ACLARACIÓN: Opuesto significa simétrico con respecto al centro del cubo."
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Juli tiene igual cantidad de monedas chicas y monedas grandes. Todas las monedas chicas tienen igual peso y todas las monedas grandes tienen igual peso. Una moneda chica y una grande, en conjunto, pesan 20 gramos. Una moneda chica junto con todas las monedas grandes pesan 188 gramos. Una moneda grande junto con todas las monedas chicas pesan 132 gramos. Determinar cuántas monedas tiene Juli, cuánto pesa cada moneda chica y cuánto cada moneda grande."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "Sea ABCD un cuadrado de lado 1. Decimos que M es un punto medial del cuadrado si existen dos puntos P, Q en los lados del cuadrado tales que PQ=1 y M es el punto medio de PQ. Determinar el conjunto de todos los puntos mediales del cuadrado ABCD."
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Se tiene un tablero de 24 24 y lápices de tres colores. Matías divide el tablero en 288 rectángulos de 2 1 o 1 2 que no se superponen ni sobresalen del tablero. Lucas debe colorear todos estos rectángulos, cada uno con uno de los tres colores, de manera que haya la misma cantidad de rectángulos de cada color y que cada rectángulo d tenga a lo más dos vecinos del mismo color que d. Demostrar que Lucas siempre puede lograr una coloración correcta. ACLARACIÓN: Dos rectángulos se dicen vecinos si tienen más de un punto de contacto."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Inicialmente en la pantalla de la computadora está el número 123. Cada minuto, automáticamente, al número de la pantalla se le suma 102. Cada vez que lo desee, Bruno puede cambiar el número de la pantalla reemplazándolo por otro número que tenga exactamente los mismos dígitos en otro orden, pero no está permitido que el nuevo número comience con 0. Determinar si Bruno puede lograr que el número de la pantalla sea siempre menor que 1000."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "En una competencia hay en total 8 jueces que califican a cada participante con SÍ o NO. Terminada la competencia resultó que, para cada dos participantes, A y B, hubo dos jueces que calificaron A con SÍ y B con SÍ; dos jueces que calificaron A con SÍ y B con NO; dos jueces que calificaron A con NO y B con SÍ y finalmente, dos jueces que calificaron A con NO y B con NO. Determinar la máxima cantidad de participantes que pudo haber en esta competencia. Dar un ejemplo con esa cantidad de participantes y explicar por qué es imposible que haya más participantes."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "En un triángulo ABC con ˆ 15ºABC = y ˆ 30ºACB= , sea M el punto medio del lado BC. La recta perpendicular a BC que pasa por A corta a BC en el punto D. Calcular la medida del ángulo ˆMAD ."
+    },
+    {
+     "anio": 2025,
+     "n": 4,
+     "texto": "Decimos que un número de cuatro dígitos n = abcd es especial si todos sus dígitos son impares y además los números de dos dígitos ab, bc y cd son divisores de n. Hallar todos los números especiales. ACLARACIÓN: Los dígitos a, b, c, d no son necesariamente distintos."
+    },
+    {
+     "anio": 2025,
+     "n": 5,
+     "texto": "Nacho tiene 7 días para prepararse para un concurso de música. Toca el piano, el violín y la flauta. Él decide que cada día practicará exactamente uno de los tres instrumentos, pero con la condición de que en cada período de 4 días consecutivos deberá practicar los tres instrumentos. Determinar de cuántas maneras diferentes puede Nacho armar su programa de entrenamiento para los 7 días."
+    },
+    {
+     "anio": 2025,
+     "n": 6,
+     "texto": "Un tablero cuadriculado de 23 23 debe cubrirse completamente, sin huecos ni superposiciones, con piezas cuadradas de 11 , 22 y 33 . Cada pieza debe cubrir exactamente 1, 4 o 9 casillas del tablero, respectivamente. Determinar la mínima cantidad de piezas de 11 necesarias para lograr el objetivo."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Nacional · Nivel 2",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Sea ABC un triángulo equilátero con lados de longitud 8 y sean D, E, F puntos en los lados BC, CA y AB respectivamente. Si BD=2 y ˆˆ60ADE DEF   , calcular la longitud del segmento AF."
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "Ana y Beto juegan al siguiente juego con una varilla de longitud 15. Comienza Ana y en su primera jugada corta la varilla en 2 trozos de longitudes enteras; luego cada jugador en su turno debe cortar uno de los trozos, a su elección, en dos nuevos trozos de longitudes enteras. Pierde el jugador que, en su turno, deja al menos un trozo de longitud igual a 1. Determinar cuál de los dos jugadores tiene una estrategia ganadora y dar su estrategia ganadora."
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "a) Dar un ejemplo de una lista infinita de números de la forma , con 0a n d n   entero, donde a y d son enteros positivos, tales que ningún número de la lista sea igual a la potencia k de un entero, para todo k=2,3,4,… . b) Dar un ejemplo de una lista infinita de números de la forma , con 0a n d n   entero, donde a y d son enteros positivos, tales que ningún número de la lista sea igual al cuadrado de un número entero, pero la lista contenga infinitos números que sean iguales a los cubos de números enteros positivos."
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Hallar todos los pares (a, b) de números racionales positivos tales que 23ab   ."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "Sea 12... nA A A un polígono regular de n lados, 3n . Inicialmente hay tres hormigas paradas en el vértice 1A . En cada minuto dos hormigas se mueven simultáneamente a un vértice vecino, pero en diferentes direcciones (una en sentido horario y la otra en sentido antihorario) y la tercera se queda en el vértice en el que está. Determinar todos los valores de n para los que después de un tiempo las tres hormigas puedan encontrarse en un mismo vértice del polígono, diferente de 1A ."
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Se construye una lista de 7 números enteros positivos con el siguiente procedimiento: cada número de la lista es la suma del número anterior más el número anterior pero escrito en orden inverso. Por ejemplo, si un número de la lista es el 23544, el siguiente es 68076 23544 44532 . (Está prohibido que un número de la lista empiece con 0, pero los inversos pueden empezar con 0.) Decidir si se puede elegir convenientemente el primer número de la lista para que el séptimo sea un número primo."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Los enteros positivos a, b y c satisfacen la igualdad 2210 3 7 0a ab c− + = . Determinar el mínimo valor posible de mcd( , ) mcd( , ) mcd( , ).a b b c c a ACLARACIÓN: mcd( , )xy designa al máximo común divisor de x e y."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Manu dibuja un triángulo ABC y marca un punto S sobre el lado BC, más cerca de B que de C. Jose debe trazar una recta que pase por S y divida al triángulo ABC en dos figuras de áreas iguales, utilizando exclusivamente una regla sin medidas y un compás. Demostrar que Jose puede cumplir su objetivo, cualquiera sea el dibujo que haga Manu. Indicar los pasos de la construcción y explicar por qué las áreas de las dos figuras son iguales."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Determinar la cantidad de parejas ( , )mn de enteros positivos, ambos menores o iguales que 1000, tales que 121 mm nn ++ ."
+    },
+    {
+     "anio": 2025,
+     "n": 4,
+     "texto": "Fede pintó cada número entero del 1 al 100 de rojo o de azul. Hay al menos un número de cada color. Se sabe que si dos números son de distinto color y su suma es menor o igual que 100 entonces la suma de los dos números es roja. También, si dos números son de distinto color y su multiplicación es menor o igual que 100 entonces la multiplicación de los dos números es azul. Si el 13 es azul, determinar cuáles son todos los números que Fede pintó de azul."
+    },
+    {
+     "anio": 2025,
+     "n": 5,
+     "texto": "Diremos que dos enteros positivos a y b, con a mayor que b, son amigos si a se puede escribir como suma de algunos divisores de b, todos ellos positivos y distintos. Por ejemplo, 19 y 12 son amigos, ya que 19 = 3 + 4 + 12. Decidir si existen 25 enteros positivos distintos tales que todo par de ellos sean amigos entre sí."
+    },
+    {
+     "anio": 2025,
+     "n": 6,
+     "texto": "Consideramos 2025 puntos en el plano que cumplen lo siguiente: dados cualesquiera 17 de ellos, existe un círculo de diámetro 1 que cubre al menos 11 de los 17 puntos. Determinar la mínima cantidad de círculos de diámetro 2 necesarios para cubrir con certeza los 2025 puntos. ACLARACIÓN: Un círculo cubre a todos los puntos que están en su borde o en su interior. Los círculos se pueden superponer."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Nacional · Nivel 3",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Determinar los números reales a, b, c, d tales que 6"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "Se tiene un tablero cuadrado de 88 con sus 64 casillas inicialmente blancas. Determinar el menor número de colores necesarios para colorear las casillas, cada una con un color, de modo que si cuatro casillas del tablero se pueden cubrir con una ficha L como la de la figura, entonces las cuatro casillas sean de distinto color. ACLARACIÓN: La ficha se puede rotar o dar vuelta."
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Sea n un entero. Determinar la mayor cantidad de números enteros positivos menores o iguales que n2 que se pueden pintar de rojo con la propiedad de que si a y b son rojos, ab , entonces ab no es rojo."
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Sobre una mesa hay 10000 fósforos, dos de los cuales están dentro de una caja. Ana y Beto juegan por turnos al siguiente juego. Cada uno en su turno agrega a la caja una cantidad de fósforos igual a un divisor propio de la cantidad que hay en ese momento en la caja (es mayor o igual que 1 y menor que el número). El juego termina cuando por primera vez hay más de 2024 fósforos en la caja y la persona que jugó el último turno es la ganadora. Si Ana comienza el juego, determinar quién tiene estrategia ganadora."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "En el triángulo ABC sean A´, B´, C´ puntos en los lados BC, CA, AB respectivamente de modo que ' ' ' .''' BA CB AC A C B A C B La recta paralela a B´C´ que pasa por A´ corta a la recta AC en P y a la recta AB en Q. Demostrar que 2.'' PQ BC"
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Un triángulo equilátero de lado de longitud entera n, con 1n , se subdivide en triangulitos de lado 1, mediante paralelas a sus lados, como se muestra en la figura para 4n . Consideramos el conjunto A de todos los puntos que son vértices de algún triangulito de lado 1. Llamamos subtriángulo a todo triángulo equilátero con sus 3 vértices en el conjunto A y sus 3 lados contenidos en líneas de la subdivisión inicial. Se quiere colorear todos los puntos de A de rojo o de azul de modo que ningún subtriángulo tenga los tres vértices de un mismo color. Si C(n) es la cantidad de coloraciones que satisfacen esta condición, calcular C(n) para cada 1n ."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Hallar todas las parejas ( , )pq de números primos positivos, no necesariamente distintos, tales que la expresión 223p pq q++ es (a) un cuadrado perfecto; (b) una potencia de 5."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Sea ABCD un cuadrilátero tal que ˆ 60ºDAB= , ˆ 90ºABC = y ˆ 120ºBCD= . Las diagonales AC y BD se cortan en el punto M. Si BM = 15 y MD = 30, calcular el área del cuadrilátero ABCD."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Determinar todos los enteros positivos n para los cuales   2n n n−= , donde  y   indican, respectivamente, la parte entera y la parte fraccionaria del número que encierran. ACLARACIÓN: Por ejemplo, 5,7 5= y  5,7 0,7= ."
+    },
+    {
+     "anio": 2025,
+     "n": 4,
+     "texto": "Sea k un entero impar mayor que 1. Sobre una mesa hay k pilas de piedras: una con 1 piedra, la siguiente con 2 piedras, la siguiente con 3 piedras, y así hasta llegar a la última con k piedras. En el primer paso se eligen 3 pilas y con todas las piedras de esas 3 pilas se forma una nueva pila, a la que se le quita una piedra. En el segundo paso se eligen 3 pilas y con todas las piedras de esas 3 pilas se forma una nueva pila, a la que se le quitan dos piedras. En general, en el paso número i, se eligen 3 pilas y con todas las piedras de esas 3 pilas se forma una nueva pila, a la que se le quitan i piedras. Después de varios pasos, queda en la mesa una sola pila, con p piedras. (a) Demostrar que el número p es un cuadrado perfecto si y sólo si los números 2k + 2 y 3k + 1 son cuadrados perfectos. (b) Determinar el mínimo valor de k para el cual p es un cuadrado perfecto. ACLARACIÓN: En cada paso, las piedras que se quitan se retiran para siempre de la mesa."
+    },
+    {
+     "anio": 2025,
+     "n": 5,
+     "texto": "Sean 1 2 100 1 2 100, ,..., , , ,...,a a a b b b 200 números reales distintos. En un tablero de 100 100 se escribió el número ijab+ en la casilla de la fila i, columna j. Resultó que en cada columna, la multiplicación de los 100 números es igual a 1. Demostrar que en cada fila la multiplicación de los 100 números es igual a 1− ."
+    },
+    {
+     "anio": 2025,
+     "n": 6,
+     "texto": "Sobre la recta real se han marcado 22 puntos 1 2 3 21 220 ... 1a a a a a       . La operación permitida es elegir dos de ellos, A y B, borrarlos y marcar el punto medio de AB. Demostrar que, sin importar cuáles sean los 22 puntos iniciales, es posible hacer 20 operaciones permitidas de modo que, al cabo de las mismas, la distancia entre los únicos dos puntos que quedan marcados sea menor o igual que 0,001. ACLARACIÓN: Considerar que, en cada operación, el punto medio de AB no coincide con ninguno de los puntos marcados."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Regional · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "En un local de venta de alfajores, Juana, Itatí y Flavia arman paquetes. Juana arma paquetes de 2, de 3 y de 4 alfajores, usando un total de 328 alfajores. Itatí arma la misma cantidad de paquetes de 2 y de 3 alfajores que Juana y el doble de paquetes de 4 alfajores que Juana, y usa un total de 468 alfajores. Flavia arma la mitad de paquetes de 2 alfajores que Juana, la tercera parte de paquetes de 3 alfajores que Juana y la misma cantidad de paquetes de 4 alfajores que Juana, usando un total de 216 alfajores. ¿Cuántos paquetes de 4 alfajores arma Juana? ¿Cuántos paquetes de 2 alfajores arma Flavia? ¿Cuántos paquetes de 3 alfajores arma Itatí?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura: AZXP, PXTR, RTSD y ZBCS son rectángulos iguales ADEF es un rectángulo Perímetro de ZBCS = 96cm Perímetro de ADEF = ¾ Perímetro de PXSD ¿Cuál es el perímetro de ABCD? ¿Cuál es el perímetro de BCEF? ¿Cuál es el perímetro de EFZS?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "En el triángulo de la figura, cada lado tiene 4 puntos marcados. Leo quiere pintar los puntos marcados con tres colores, rojo, verde y azul, de modo que se cumplan las siguientes condiciones: • los tres vértices tienen colores distintos • entre los 4 puntos de la base aparecen los tres colores • en cada uno de los lados laterales, entre los 4 puntos marcados aparecen exactamente dos colores • no hay 5 o más puntos de un mismo color ¿De cuántas maneras puede hacerlo? Explica cómo las contaste. Tu domicilio: Calle…………………………………Número………… Piso…… depto…… Código Postal………… Teléfono………………………………………………………………… 1) Luna compra frascos de perfume de tres clases: chicos de 50ml, medianos de 75ml y grandes de 100ml. En total compra 112 frascos de perfume. Entre todos los frascos que compra contienen 7900ml. Si Luna comprara el doble de frascos chicos, la misma cantidad de frascos medianos y la misma cantidad de frascos grandes, tendría un total de 10300ml de perfume. ¿Cuántos frascos de cada clase compra Luna? 2) En la figura: ABCD es un rectángulo y EFGH es un cuadrado AD = 2EF AF = ED Área de EFGH = 324cm2 Perímetro de ABCD = 132cm Perímetro de BCHG = 84cm ¿Cuál es el perímetro de ABGF? ¿Cuál es el área de ABGF? ¿Cuál es el área de CDFG? ¿Cuál es el área de BDG? 3) Teo escribe la lista de todos los números de 4 cifras que cumplen las siguientes condiciones: • son números pares • no tienen cifras repetidas • la suma de sus cifras es 24. ¿Cuántos números tiene la lista de Teo? Explica cómo los contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Determinar cuántas maneras hay de elegir cuatro números enteros a, b, c, d, no necesariamente distintos, de modo que se cumplan simultáneamente las siguientes dos condiciones:  cada uno de los números a, b, c y d es mayor o igual que 0 y menor o igual que 99;  3210 10 10 2025a b c d       ."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "a) Se tienen dos líneas paralelas, una de 7 puntos y la otra de 7 corazones (ver figura). Dos puntos vecinos están siempre a distancia 1, ocurre lo mismo con los corazones, y cada punto está a distancia 1 del corazón que tiene abajo. Determinar si es posible, trazando 7 segmentos rectos, unir cada punto con un corazón, sin repetir corazones, de modo que las longitudes de los 7 segmentos sean todas distintas.               b) Se agregan un punto y un corazón a la figura anterior, también a distancia 1. Determinar si es posible, trazando 8 segmentos rectos, unir cada punto con un corazón, sin repetir corazones, de modo que las longitudes de los 8 segmentos sean todas distintas.                 En cada caso: si la respuesta es sí, mostrar una forma de trazar los segmentos; si la respuesta es no, explicar por qué es imposible."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sea ABC un triángulo tal que ˆ 90C y el lado BC es mayor que el lado AC. Sea D el punto medio de AB. La recta perpendicular a AB que pasa por D corta al lado BC en E y a la prolongación del lado AC en F. Se sabe que EF = AB. Calcular la medida de los ángulos ˆFBC y ˆBAC . EN TODOS LOS PROBLEMAS, LA RESPUESTA SIN UNA DEMOSTRACIÓN O"
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Regional · Nivel 2",
+   "problemas": [
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Se tienen 9 pesas y cada una de ellas tiene escrito su peso medido en gramos: 11, 12, 13, 14, 15, 16, 17, 18, 19 respectivamente. Se sabe que exactamente una de las pesas es más liviana de lo que tiene escrito y que las restantes tienen escritos los pesos correctos. Decidir si siempre es posible, usando dos veces una balanza de dos platos, determinar con certeza cuál es la pesa que tiene escrito el peso incorrecto. ACLARACIÓN: Una balanza de dos platos solamente informa si los objetos en el plato izquierdo pesan más, igual o menos que los objetos en el plato derecho."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Hallar todas las parejas (a, b) de números enteros positivos, con ab , que satisfacen mcm( , ) mcd( , )a b a b a b a b     . ACLARACIÓN: mcm(x, y) designa al mínimo común múltiplo de x e y; mcd(x, y) designa al máximo común divisor de x e y."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sea ABC un triángulo tal que ˆ 90C y el lado AC es mayor que el lado BC. Sea P el punto del lado AC tal que ˆ 19PBC . Sea r la recta paralela a BC que pasa por A. La recta BP corta a r en el punto Q. Se sabe que PQ = 2AB. Calcular la medida de los ángulos del triángulo ABC. EN TODOS LOS PROBLEMAS, LA RESPUESTA SIN UNA DEMOSTRACIÓN O"
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Regional · Nivel 3",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "En una bolsa hay un total de 1440 caramelos de cuatro gustos: ananá, frutilla, limón y naranja. Si se sacaran todos los caramelos de ananá y la tercera parte de los caramelos de frutilla, quedarían 1040 caramelos en la bolsa. Si se sacaran el 20% de los caramelos de frutilla y el 40% de los caramelos de naranja, quedarían 1128 caramelos en la bolsa. Si se sacaran la mitad de los caramelos de ananá y la mitad de los caramelos de limón, quedarían 1230 caramelos en la bolsa. ¿Cuántos caramelos de cada gusto hay en la bolsa?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura: AMND es un rectángulo AB=BE=CE=CD AM=AB Área de AMND = 768cm2 ángulo ABE = ángulo DCE = 120° ¿Cuál es el área de ADE? ¿Cuál es el perímetro de ADE? ¿Cuál es el área de AMBE? ¿Cuál es el área de AME?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "En el mercado hay verduras y frutas. Las verduras son zanahorias de 100g y berenjenas de 300g. Las frutas son manzanas de 200g y peras de 200g. Ceci quiere llevar por lo menos una verdura y por lo menos una fruta. En su bolsa de compras puede llevar 1000g o menos. ¿De cuántas maneras distintas puede elegir lo que lleva? Explica cómo las contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "En una circunferencia de diámetro AB se trazan dos cuerdas paralelas a AB, una en cada semiplano determinado por la recta AB. Las longitudes de las cuerdas son 10 y 16 respectivamente, y la distancia entre las cuerdas es de 9. Determinar la longitud del radio de la circunferencia. ACLARACIÓN: Una cuerda es un segmento que conecta dos puntos de la circunferencia."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Emi escribe una sucesión de números enteros con el siguiente procedimiento: 1a es igual a 1; 2a es el resultado de sumar 2 + 3;"
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Determinar de cuántas maneras se pueden elegir 42 números 1 2 3 42, , ,...,x x x x , cada uno de ellos igual a 1 o a –1, de manera que se cumpla la igualdad 1 2 2 3 3 4 41 42 42 1... 34x x x x x x x x x x           . ACLARACIÓN: La suma tiene 42 términos. EN TODOS LOS PROBLEMAS, LA RESPUESTA SIN UNA DEMOSTRACIÓN O"
+    },
+    {
+     "anio": 2025,
+     "n": 4,
+     "texto": "a es el resultado de sumar 7 + 8 + 9 + 10; etcétera. En cada paso se suma un número más que en el paso anterior. La sucesión de Emi empieza así: 1, 5, 15, 34, 65, … . a) Calcular 101a . b) Entre todos los números que aparecen en la sucesión, hallar el más cercano a 20252025."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Zonal · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Juani y Bibi fueron a la veterinaria a comprar alimento para gatos. El alimento para gatos viene en bolsas o en cajas. Juani compró 2 bolsas y 3 cajas y llevó en total 95 kg. Bibi compró 4 bolsas y 7 cajas y llevó en total 205 kg. ¿Cuántos kg de alimento tiene una caja? ¿Cuántos kg de alimento tiene una bolsa?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura: ABC, ADF, BGE y DEC son triángulos equiláteros. AD = DC y BE = EC Perímetro de ABC = 54 cm ¿Cuál es el perímetro de ABED? ¿Cuál es el perímetro de ABGF?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Con los dígitos 3 – 4 – 5 – 6 – 7, Javi escribe la lista de todos los números de tres cifras que cumplen estas condiciones:  son impares,  tienen todas sus cifras distintas. ¿Cuántos números tiene la lista de Javi? Explica cómo los contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Juli tiene una caja con bolitas y les propone a sus tres amigos que adivinen cuántas bolitas hay en la caja. Alan dice que hay 192, Bruno dice que hay 205 y Caro dice que hay 163. A continuación, Juli informa que uno de sus amigos se equivocó por 22 bolitas, otro por 20 y otro por 9, pero no aclara, en cada caso, si el error fue por exceso o por defecto, ni a quién le corresponde cada error. Determinar la cantidad de bolitas que hay en la caja."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Hallar todos los números enteros positivos de dos dígitos ab tales que ab+ba sea igual a un número entero elevado al cuadrado."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sean ABC un triángulo equilátero y D el punto del lado BC tal que oˆ 21CAD  . Consideramos el punto E de la recta AD tal que AB BE . Calcular la medida de los ángulos del triángulo BCE. Aclaración. El punto D está ubicado entre A y E."
+    },
+    {
+     "anio": 2026,
+     "n": 1,
+     "texto": "En una caja hay fichas de tres colores: blanco, negro y rojo. De color blanco hay 36 fichas más que de color negro. De color rojo hay 27 fichas más que de color negro. Las fichas de color blanco y las fichas de color rojo son, en total, 105. ¿Cuántas fichas de cada color hay en la caja?"
+    },
+    {
+     "anio": 2026,
+     "n": 2,
+     "texto": "En la figura: BC = 14cm AB = AE y BD = CD = ED Perímetro de ABDE = 84cm Perímetro de BDE = 80cm Perímetro de ABE = 64cm ¿Cuál es el perímetro de BCDE? ¿Cuál es el perímetro de BCD? ¿Cuánto mide cada uno de los lados de ABE?"
+    },
+    {
+     "anio": 2026,
+     "n": 3,
+     "texto": "Ani, Clara, Dani, Ema, Fede y Mara son amigos. Van al cine y se ubican en una fila de 6 asientos. Ani y Mara se sientan una al lado de la otra, Mara a la derecha de Ani. Fede se sienta en una punta de la fila. ¿De cuántas maneras distintas pueden elegir sus asientos los 6 amigos? Explica cómo las contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Zonal · Nivel 2",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Lucas tiene una caja llena de figuritas. Le regala la mitad a su hermano y un sexto a su hermana. Le quedaron 142 figuritas. ¿Cuántas figuritas tenía Lucas en la caja? ¿Cuántas figuritas le regaló a su hermana?"
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En la figura: ABCD y EFGH son rectángulos. En cada una de las cuatro esquinas de ABCD hay un cuadrado de lado 7 cm. Perímetro de EFGH = 92 cm AB = EH ¿Cuál es el perímetro de ABCD? ¿Cuál es el área de EFGH?"
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Manu tiene 4 fichas triangulares, 3 fichas cuadradas y 2 fichas redondas. Quiere ubicarlas en este tablero numerado, una en cada casilla, de modo que todas las fichas triangulares ocupen casillas con números impares. 1 2 3 4 5 6 7 8 9 ¿De cuántas maneras puede hacerlo? Explica cómo las contaste."
+    },
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "En el pizarrón están escritos todos los números enteros positivos de cinco cifras n=abcde que satisfacen simultáneamente:  los dígitos pueden valer 1,2,3,4 o 5 y se pueden repetir,  la multiplicación de los cinco dígitos de n es igual a 12. Determinar la cantidad de números n escritos en el pizarrón."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "Manuel dividió 2025 por un número entero positivo n, y el resto que obtuvo en esta división es 36. Hallar todos los posibles valores del número n por el que dividió Manuel."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sea ABCD un cuadrado de lados AB, BC, CD y DA. Sean K y L los puntos medios de los lados BC y DA respectivamente. El punto F en el segmento CL es tal que el triángulo BCF es rectángulo en F. Calcular área( ) área( ) ABKF ABCD ."
+    },
+    {
+     "anio": 2026,
+     "n": 1,
+     "texto": "Jaz, Luli y Sofi coleccionan figuritas. Sofi tiene 19 figuritas más que Jaz. Luli tiene 27 figuritas menos que las que tienen, en total, Jaz y Sofi. Entre las tres, tienen 151 figuritas. ¿Cuántas figuritas tiene cada una?"
+    },
+    {
+     "anio": 2026,
+     "n": 2,
+     "texto": "En la figura: AD = CE y CD = BE AFBE es un rectángulo AC = BC = 25cm Perímetro de ABC = 80cm CD = 4/5 de AB AE = 3/5 de AB ¿Cuál es el perímetro de ABCD? ¿Cuál es el área de AFBE? ¿Cuál es el área de BCE?"
+    },
+    {
+     "anio": 2026,
+     "n": 3,
+     "texto": "En el siguiente tablero de dos filas Joaqui quiere ubicar 4 fichas rojas y 4 fichas verdes, una en cada casilla, de modo que en cada fila haya por lo menos una ficha de cada color. ¿De cuántas maneras puede hacerlo? Explica cómo las contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "OMA Zonal · Nivel 3",
+   "problemas": [
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Se tienen 72 pesas que pesan 1gr, 2gr, 3gr, … ,72gr (todos los pesos enteros desde 1 hasta 72 gramos). Distribuir las 72 pesas en tres grupos de modo tal que los tres grupos sean de igual peso. Aclaración: Los grupos pueden tener distintas cantidades de pesas."
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "En el pizarrón está la lista de todos los números capicúas de cinco cifras, ordenada de menor a mayor; el primer número es 10001 y el último es 99999. Calcular la cantidad de números escritos en el pizarrón, determinar cuál es el número que se encuentra en la posición 434 y hallar en qué posición se encuentra el número 79597. Aclaración. Un número es capicúa si se lee igual de derecha a izquierda que de izquierda a derecha. Por ejemplo: 56665 y 30903."
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Sea ABC un triángulo rectángulo e isósceles, con oˆ 90C  . Sean los puntos P, Q y S en los lados BC, CA y AB respectivamente y R en el interior del triángulo ABC de modo que PQRS es un cuadrado de lados PQ, QR, RS y SP. Si 2PC QC , calcular área ( ) área ( ) PQRS ABC ."
+    },
+    {
+     "anio": 2026,
+     "n": 1,
+     "texto": "Luna tiene una caja con monedas. Le regala 1/10 de las monedas de la caja a su hermanita y luego, retira 1/3 de las monedas que quedan en la caja para regalárselas a una amiga. Ahora, en la caja quedan 792 monedas. ¿Cuántas monedas le regaló a su hermanita? ¿Cuántas monedas le regaló a su amiga?"
+    },
+    {
+     "anio": 2026,
+     "n": 2,
+     "texto": "En la figura: ABEF es un cuadrado ACDF es un rectángulo CE = BC + ½AB Perímetro de ACDF = 154cm Perímetro de BCDE = 98cm ¿Cuál es el perímetro de ACEF? ¿Cuál es el área de ACDE? ¿Cuál es el área de ACE?"
+    },
+    {
+     "anio": 2026,
+     "n": 3,
+     "texto": "Nina tiene lápices de tres colores: rojo, verde y azul. Quiere pintar los 6 triangulitos de la figura de modo que: • En cada uno de los triángulos ABC y DEF están los tres colores. • Si dos triangulitos comparten un lado, son de distinto color. ¿De cuántas maneras puede hacerlo? Explica cómo las contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "Olimpiada Rioplatense",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Sea ABC un triángulo con BCACAB. Se marca un punto X sobre el lado BC con AXXC . Sea Y un punto del segmento AX con CY AB . Probar que ˆˆCYX ABC ."
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "En Tigre hay 2024 islas, algunas de ellas conectadas por un puente de ida y vuelta. Se sabe que se puede ir de cualquier isla a cualquier otra usando solamente los puentes (posiblemente varios de ellos). En k de las islas hay una bandera (0 2024)k  . Ana quiere destruir algunos de los puentes de forma tal que después de hacerlo se cumplan las siguientes dos condiciones:  Si una isla tiene una bandera, queda conectada a una cantidad impar de islas.  Si una isla no tiene una bandera, queda conectada a una cantidad par de islas. Determinar todos los valores de k para los cuales Ana siempre puede lograr su objetivo sin importar cuál sea la configuración inicial de puentes y cuales sean las islas con una bandera."
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Dado un conjunto S de números enteros, una operación permitida consiste de los siguientes tres pasos:  Elegir un entero positivo n.  Elegir n + 1 elementos 01, ,..., naa a S , 0na  , no necesariamente distintos.  Agregar al conjunto S todas las raíces enteras del polinomio 12 1210 nn nnax a x ax ax a     . Beto debe elegir un conjunto inicial S y hacer varias operaciones permitidas, de manera que al final del proceso S contenga entre sus elementos a los 2024 números enteros 1, 2, 3, …, 2023, 2024. Determinar el menor k para el cual existe un conjunto inicial S de k elementos que le permita a Beto cumplir su objetivo. Versión: ESPAÑOL San Isidro – 6 de Diciembre de 2024"
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Hay 4 países: Argentina, Brasil, Perú y Uruguay. Cada país consiste de 4 islas. Hay puentes de ida y vuelta entre algunas de las 16 islas. Carlos notó que siempre que recorra algunas de las islas usando los puentes, sin usar dos veces el mismo puente y terminando en la isla en la que comenzó su recorrido, necesariamente visitará al menos una isla de cada país. Determinar el mayor número de puentes que puede haber."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "Sea S = {2, 3, 4, . . .} el conjunto de los enteros positivos mayores a 1. Hallar todas las funciones f : S → S que satisfacen mcd(a, f(b))  mcm(f(a), b) = f(ab) para todo par de enteros a, b ∈ S. Aclaración: mcd(a, b) es el máximo común divisor de a y b, y mcm(a, b) es el mínimo común múltiplo de a y b."
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Sea ABC un triángulo acutángulo con ABAC y sea H su ortocentro. Sean D, E, F y M los puntos medios de BC, AC, AB y AH respectivamente. Demostrar que los circuncírculos de los triángulos AHD, BMC y DEF pasan los tres por un mismo punto en común. Versión: ESPAÑOL"
+    }
+   ]
+  },
+  {
+   "nombre": "Selectivo Iberoamericana (Arg)",
+   "problemas": [
+    {
+     "anio": 2024,
+     "n": 1,
+     "texto": "Hallar todos los números primos positivos p, q que satisfacen la ecuación 4 2 2( 10 ) ( 3)p p p q q q    ."
+    },
+    {
+     "anio": 2024,
+     "n": 2,
+     "texto": "Sobre un tablero de 55 se colocan fichas formadas por 4 casillas, como se ve en la figura, cubriendo exactamente 4 casillas del tablero. Las fichas se pueden rotar o dar vuelta. También se pueden superponer, pero no pueden sobresalir del tablero. Supongamos que cada casilla del tablero está cubierta por a lo más dos fichas. Hallar el número máximo de casillas del tablero que pueden estar cubiertas (por una o por dos fichas)."
+    },
+    {
+     "anio": 2024,
+     "n": 3,
+     "texto": "Sea ABC un triángulo acutángulo con sus tres lados distintos y sea M el punto medio del lado BC. La bisectriz del ángulo ˆBAC , la mediatriz del lado AB y la mediatriz del lado AC definen un nuevo triángulo. Sea H el punto de intersección de las tres alturas de este nuevo triángulo. Demostrar que H pertenece al segmento AM. ACLARACIÓN. La mediatriz de un segmento es la perpendicular al segmento que pasa por su punto medio. PRUEBA DE SELECCIÓN EN TODOS LOS PROBLEMAS,"
+    },
+    {
+     "anio": 2024,
+     "n": 4,
+     "texto": "Determinar todos los números enteros con 2n tales que existen dos permutaciones 1 2 1 2( , ,..., ) y ( , ,..., )nna a a b b b de los números 1, 2, …, n que satisfacen que los n números 1 1 2 2( , ,..., )nna b a b a b   son n enteros consecutivos."
+    },
+    {
+     "anio": 2024,
+     "n": 5,
+     "texto": "Hallar todas las funciones :f  tales que 2 2 2 2( ) ( ) ( ) ( )x y f xy x f x y y f xy   para todos x, y números reales."
+    },
+    {
+     "anio": 2024,
+     "n": 6,
+     "texto": "Uri tiene 99 bolsas vacías y una cantidad ilimitada de pelotas, donde el peso de cada pelota es un número de la forma 3n donde n es un entero que puede variar de una pelota a otra pelota (se permiten exponentes enteros negativos, como por ejemplo, 4 13 81   , y el exponente 0, donde 031 ). Uri eligió una cantidad finita de pelotas y las distribuyó en las bolsas de manera que todas las bolsas quedaron con el mismo peso total y no sobró ninguna pelota. Se sabe que Uri eligió a lo más k pelotas del mismo peso. Hallar el menor valor posible de k."
+    }
+   ]
+  },
+  {
+   "nombre": "Ñandú Intercolegial / Interescolar · Nivel 3",
+   "problemas": [
+    {
+     "anio": 2026,
+     "n": 1,
+     "texto": "María tiene lápices de dos colores, rojo y negro. Tiene, en total, 680 lápices. Arma cajas de 2 lápices rojos y cajas de 12 lápices negros. En total, arma 39 cajas más de lápices rojos que de lápices negros. Usa todos los lápices. ¿Cuántas cajas de lápices rojos y cuántas cajas de lápices negros armó? ¿Cuántos lápices negros tenía?"
+    },
+    {
+     "anio": 2026,
+     "n": 2,
+     "texto": "En la figura: BCDO es un cuadrado ABOG y DEFO son rectángulos GO = 2 FO y BC = 2 AB Perímetro de ACDG = 140cm ¿Cuál es el perímetro de BCEF? ¿Cuál es el área de DEFO? ¿Cuál es el área de ABFG?"
+    },
+    {
+     "anio": 2026,
+     "n": 3,
+     "texto": "Seba escribe todos los números de tres cifras que cumplen estas condiciones: • son impares • tienen todas sus cifras distintas • son mayores que 726 ¿Cuántos números escribe Seba? Explica cómo los contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "Ñandú Nacional · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "En la casa del té venden tres variedades, té negro, té rojo y té verde, en tres tipos de bolsas: grandes de 250g, medianas de 100g y pequeñas de 50g. Hoy vendieron el mismo número de bolsas medianas que de bolsas pequeñas. En total, se vendieron 13.500 gramos de té en 117 bolsas. De las bolsas vendidas, 2/3 de las grandes eran de té negro y 4/5 de las pequeñas eran de té verde. Todas las demás bolsas vendidas eran de té rojo. ¿Cuántas bolsas grandes, cuántas medianas y cuántas pequeñas vendieron? ¿Cuántos gramos de té rojo vendieron?"
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "En la figura: BCFG, ABIH y CDEJ son rectángulos I es punto medio de BG, J es punto medio de CF BC = JF y 5 AB = 4 GH Perímetro de BCFG = 144cm Perímetro de ACJH = 160cm Perímetro de BDEI = 132cm Perímetro de EFGH = 168 cm ¿Cuál es el perímetro de ADEH? ¿Cuál es el perímetro de ABGH? ¿Cuál es el perímetro de BDEFG? ¿Cuál es el perímetro de ADEFGH?"
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Luciano quiere escribir todos los dígitos del 0 al 9, uno en cada casilla del tablero, de modo que: • la suma de los números de cada una de las tres columnas sea la misma, • los números de cada columna están ordenados de menor a mayor. ¿De cuántas maneras distintas puede hacerlo? Explica cómo las contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "Ñandú Nacional · Nivel 2",
+   "problemas": [
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Un club organizó tres campamentos, uno en enero, uno en marzo y otro en septiembre. Los campamentos de enero y marzo duraron 4 días. El campamento de septiembre duró 8 días. En el campamento de enero, por día, cada participante recibió 1/2 litro de leche, 1/2 litro de jugo y 1 litro de agua. En el campamento de marzo, por día, cada participante recibió 1/2 litro de leche, 1/4 litro de jugo y 1 litro y medio de agua. En el campamento de septiembre, por día, cada participante recibió 1/4 litro de leche y 2 litros de agua. Para los tres campamentos se necesitaron, en total, 96 litros de leche, 42 litros de jugo y 468 litros de agua. ¿Cuántos participantes hubo en cada campamento?"
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "En la figura: CDEJ y FGHI son cuadrados iguales ABCH y CDGH son rectángulos iguales M es punto medio de AB PM es perpendicular a AB Perímetro de IJEF= 2 Perímetro de CDEJ Perímetro de AMNH = 112cm Perímetro de EFP = 98cm Área de FOP = 84cm2 ¿Cuál es el área de MJEPFI? ¿Cuál es el área de BEPF? ¿Cuál es el área de ACDE? ¿Cuál es el área de BPI?"
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Usando todos o algunos de los dígitos 1, 2, 3 y 4, Martín quiere armar números de 7 cifras que cumplan las dos condiciones siguientes: • Tienen la misma cantidad de dígitos 1 que de dígitos 2. • Tienen menos cantidad de dígitos 3 que de dígitos 4. ¿De cuántas maneras puede hacerlo? Explica cómo las contaste."
+    }
+   ]
+  },
+  {
+   "nombre": "Ñandú Regional · Nivel 1",
+   "problemas": [
+    {
+     "anio": 2025,
+     "n": 1,
+     "texto": "Luis anota las distancias que recorre caminando, en bici y en moto cada mes. El mes pasado recorrió en total 288 km. Si hubiese caminado la misma distancia, recorrido en bici la misma distancia y recorrido en moto la mitad, en total habría recorrido 225 km. Si hubiese caminado el doble, recorrido en bici la mitad y recorrido en moto la misma distancia, en total habría recorrido 315 km. ¿Qué distancia recorrió Luis en moto el mes pasado? ¿Qué distancia recorrió Luis en bici el mes pasado?"
+    },
+    {
+     "anio": 2025,
+     "n": 2,
+     "texto": "En la figura: CDKJ y BEGH son cuadrados GHIL es un rectángulo ABH y EFG son triángulos iguales BC = DE y AB = CD Perímetro de BDKI = 104cm Perímetro de GHIL = 80cm Perímetro de EFG = 96cm ¿Cuál es el perímetro de BELI? ¿Cuál es el perímetro de BEGH? ¿Cuál es el perímetro de AEFH?"
+    },
+    {
+     "anio": 2025,
+     "n": 3,
+     "texto": "Utilizando los dígitos 7, 8, 9 y 0, Agus escribe todos los números que cumplen estas condiciones: • tienen 5 cifras, • tienen los dígitos 7, 8, 9 y 0 una o más veces cada uno. ¿Cuántos números escribe Agus? Explica cómo los contaste. Aclaración: Los números no pueden empezar con 0."
+    }
+   ]
+  }
+ ]
+}

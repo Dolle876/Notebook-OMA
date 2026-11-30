@@ -1,0 +1,22 @@
+('Selectivo Iberoamericana (Arg)', 2024)	'Selección argentina ↗'	https://www.oma.org.ar/contents/enunciados/pdf/iberoamericana/2024/Sel_ibero_2024.pdf
+('IMO', 2024)	'65 Olimpíada Internacional de Matemática ↗'	https://www.oma.org.ar/contents/enunciados/pdf/imo/2024/IMO_2024.pdf
+('OMA Intercolegial / Interescolar', 2024)	'Interescolar ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2024/inter_n_2024.pdf
+('OMA Nacional', 2024)	'Nacional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2024/nacional_n_2024.pdf
+('OMA Regional', 2024)	'Regional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2024/regional_n_2024.pdf
+('OMA Zonal', 2024)	'Zonal ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2024/zonal_n_2024.pdf
+('OMA Intercolegial / Interescolar', 2025)	'Interescolar ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2025/inter_n_2025.pdf
+('Ñandú Nacional', 2025)	'Nacional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2025/nandu_nacional_2025.pdf
+('Ñandú Regional', 2025)	'Regional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2025/nandu_regional_2025.pdf
+('OMA Zonal', 2025)	'Zonal ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2025/zonal_n_2025.pdf
+('Ñandú Intercolegial / Interescolar', 2026)	'Interescolar ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2026/nandu_intercolegial_2026.pdf
+('OMA Zonal', 2026)	'Zonal ↗'	https://www.oma.org.ar/contents/enunciados/pdf/nandu/2026/zonal_n_2026.pdf
+('OMA Intercolegial / Interescolar', 2024)	'Intercolegial ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2024/Intercolegial_2024.pdf
+('OMA Nacional', 2024)	'Nacional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2024/NACIONAL_OMA_2024.pdf
+('OMA Regional', 2024)	'Regional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2024/REGIONAL_OMA_2024.pdf
+('OMA Zonal', 2024)	'Zonal ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2024/ZONAL_OMA_2024.pdf
+('OMA Intercolegial / Interescolar', 2025)	'Intercolegial ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2025/oma_inter_2025.pdf
+('OMA Nacional', 2025)	'Nacional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2025/oma_nacional_2025.pdf
+('OMA Regional', 2025)	'Regional ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2025/oma_regional_2025.pdf
+('OMA Zonal', 2025)	'Zonal ↗'	https://www.oma.org.ar/contents/enunciados/pdf/oma/2025/oma_zonal_2025.pdf
+('Olimpiada Rioplatense', 2024)	'XXXI Olimpíada Matemática Rioplatense ↗'	https://www.oma.org.ar/contents/enunciados/pdf/rioplatense/2024/RIOPLATENSE_2024.pdf
+('Información', 0)	'Información'	https://www.oma.org.ar/enunciados/index.htm
