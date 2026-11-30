@@ -1,14 +1,4 @@
-#!/usr/bin/env python3
 
-
-    pip install requests beautifulsoup4 pypdf playwright && playwright install chromium
-
-Uso:
-    python generar_catalogo.py --listar          # solo muestra los archivos encontrados y cómo los clasificó
-    python generar_catalogo.py                   # descarga y genera catalogo.json
-    python generar_catalogo.py --fuente Mayo     # solo olimpiadas cuyo nombre contenga "Mayo"
-    python generar_catalogo.py --imo-oficial     # además baja la IMO desde imo-official.org
-"""
 import hashlib, io, json, os, re, sys, time
 from urllib.parse import urljoin, unquote
 import requests
