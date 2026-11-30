@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-"""Genera catalogo.json con TODO el archivo de enunciados de la OMA (OMA, Ñandú, internacionales, etc.).
 
-El archivo de la OMA (oma.org.ar/enunciados) se arma con JavaScript, por eso se usa un navegador
-automático (Playwright) para "ver" la página como la ve una persona y juntar los links.
 
-Instalación (la hace sola GitHub Actions; en tu compu sería):
     pip install requests beautifulsoup4 pypdf playwright && playwright install chromium
 
 Uso:
